@@ -26,7 +26,7 @@ Not "a padel tournament". A night out where every point you win is saved forever
 **"Every point counts."** Short, true to the product, works in captions, on posters and on the big screen. The founders' brand line **"Play beyond."** stays on the logo lockup. The brief's own phrase "Every point you win is saved forever" is used as the explainer line.
 
 ### The pre-launch device: Moonrise
-The countdown is a moon filling up. Crescent on the first teaser, quarter mid-way, gibbous the day before, full moon on launch night. It's ours (the moon mark is the logo), it needs no explanation, and it tells followers how close launch is without a single word. We use "Moonrise" for the countdown and avoid rockets and launch-pad imagery, which would point people to Rocket Padel.
+The teasers show a moon filling up: crescent first, then fuller, full moon on launch night. It's ours (the moon mark is the logo) and it needs no explanation. There is **no countdown** (Hola, 5 Dec 2026): the launch date will be fixed at short notice, so no post says how many days are left. We avoid rockets and launch-pad imagery, which would point people to Rocket Padel.
 
 ### Five footfall levers this plan pulls
 1. **Lower the barrier.** Beginner-first messaging (D League, no partner needed, your name is already on the tablet).
@@ -67,37 +67,37 @@ The creatives use the brief's deep-space look (galaxy backgrounds, star fields, 
 
 ## 4. Pre-launch: Moonrise (about two weeks)
 
-Days are counted back from launch night (**L**). Post feed at 8 to 10 PM Dubai time. Weekend Saturday and Sunday. Each line lists the creative file in `creatives/png/`.
+Days count up from the first post (Day 1). Day 16 is launch day and is posted only once the date is fixed; the earlier posts can be stretched if the date moves. Post feed at 8 to 10 PM Dubai time. Weekend Saturday and Sunday. Each line lists the creative file in `creatives/png/`.
 
 ### Week 1: curiosity (no logo name, no details)
 
 | Day | Feed | Stories | Job |
 | --- | --- | --- | --- |
-| L-15 | **R00 Reel "Something big is coming"** (opening post, Higgsfield clip). The first thing on the grid. | Share the Reel to Stories with a "?" question sticker: "What do you think it is?" | Open the account with motion, not a poster. |
-| L-14 | **P01 Teaser "Something is rising"** (crescent). Or as a Reel: Reel 1. | Repost with a "?" question sticker: "What do you think is coming?" | Stop the scroll. Start the mystery. |
-| L-13 | **R01a Reel "The lights are coming on."** (Higgsfield: floodlights switch on over an empty court) | Share to Stories with an emoji slider on the lights | Keep the momentum from R00. |
-| L-12 | **P02 Teaser "Every rally. Every point. Gone."** | Poll: "Do you know how many points you won this year?" Yes / No idea | Plant the pain: nobody records social padel. |
-| L-11 | **R01b Reel "Every point will count."** (Higgsfield: slow-motion ball into the glass, blue ripple) | Share to Stories: "Guess what we're counting" question box | Tease the core idea: points that are saved. |
-| L-10 | **P03 Teaser "16 · 4 · 6 · 1"** | Slider sticker on "How competitive are you?" | Hint at the format without explaining it. |
-| L-9 | **R01c Reel "The moon rises soon."** (Higgsfield: full moon rising over a rooftop court) | Share to Stories with a notify sticker | Tie the name to the moon without saying it. |
-| L-8 | **P04 Teaser "Scores locked"** | "Round 6 is secret. What do you think that means?" question box | Plant the reveal. Answers become content for L-6. |
-| L-7 | **R01d Reel "16 players. One podium."** (Higgsfield: ball bounces send blue shockwaves across the court) | **P09 Countdown "7 days to moonrise"** | Countdown starts. Add the Instagram countdown sticker set to launch night. |
+| Day 1 | **R00 Reel "Something big is coming"** (opening post, Higgsfield clip). The first thing on the grid. | Share the Reel to Stories with a "?" question sticker: "What do you think it is?" | Open the account with motion, not a poster. |
+| Day 2 | **P01 Teaser "Something is rising"** (crescent). Or as a Reel: Reel 1. | Repost with a "?" question sticker: "What do you think is coming?" | Stop the scroll. Start the mystery. |
+| Day 3 | **R01a Reel "The lights are coming on."** (Higgsfield: floodlights switch on over an empty court) | Share to Stories with an emoji slider on the lights | Keep the momentum from R00. |
+| Day 4 | **P02 Teaser "Every rally. Every point. Gone."** | Poll: "Do you know how many points you won this year?" Yes / No idea | Plant the pain: nobody records social padel. |
+| Day 5 | **R01b Reel "Every point will count."** (Higgsfield: slow-motion ball into the glass, blue ripple) | Share to Stories: "Guess what we're counting" question box | Tease the core idea: points that are saved. |
+| Day 6 | **P03 Teaser "16 · 4 · 6 · 1"** | Slider sticker on "How competitive are you?" | Hint at the format without explaining it. |
+| Day 7 | **R01c Reel "The moon rises soon."** (Higgsfield: full moon rising over a rooftop court) | Share to Stories with a notify sticker | Tie the name to the moon without saying it. |
+| Day 8 | **P04 Teaser "Scores locked"** | "Round 6 is secret. What do you think that means?" question box | Plant the reveal. Answers become content for Day 10. |
+| Day 9 | **R01d Reel "16 players. One podium."** (Higgsfield: ball bounces send blue shockwaves across the court) | Share the Reel to Stories | Build the anticipation without a date. |
 
 ### Week 2: reveal, explain, convert
 
-Week 2 alternates designed posts and Higgsfield Reels: Reel (L-6), carousel (L-5), Reel (L-4), carousel (L-3), post (L-2), poster (L-1), Reel (L).
+Week 2 alternates designed posts and Higgsfield Reels: Reel (Day 10), carousel (Day 11), Reel (Day 12), carousel (Day 13), post (Day 14), poster (Day 15), Reel (Day 16).
 
 | Day | Feed | Stories | Job |
 | --- | --- | --- | --- |
-| L-6 | **P05 Reveal** "Padel nights where every point counts" + **R06 Reel "Every point counts"** (brand film, Higgsfield, 16 s) as Collab with the venue if they agree | Share the reveal. Link sticker to WhatsApp MOON. **P10 Join the mission** | Name the brand. Open the list. |
-| L-5 | **P06 Carousel "How a Moon Padel night works"** (8 slides) | Reply to the best L-8 guesses about round 6 | Answer "what is it?" in 30 seconds. |
-| L-4 | **R07 Reel "What is an Americano?"** (Higgsfield explainer, 15 s). Film the founder version later with cover L19. | **P11 "Which league are you?"** quiz | Educate beginners, the biggest audience. |
-| L-3 | **P07 Carousel "From Earth to the Moon"** (10 medals, 4 slides) | **P09 Countdown "3 days"** | Show the long game: why come back. |
-| L-2 | **P08 Find your league** | **P13 Founding 16** with the real confirmed count | Help people self-select D or C. Social proof, only with real numbers. |
-| L-1 | **P12 First night poster** (all details confirmed) | **P09 Countdown "1 day"**, Founding 16 update | The ask. Date, time, venue, fee, 16 spots. |
-| L | **R08 Reel "Tonight."** (14, 7, 3, 1 countdown into a full moon rising beside Burj Khalifa over the Dubai skyline, 12 s) on the morning; **P09 "Tonight"** Story | Match-day Story set (section 6) | Launch. |
+| Day 10 | **P05 Reveal** "Padel nights where every point counts" + **R06 Reel "Every point counts"** (brand film, Higgsfield, 16 s) as Collab with the venue if they agree | Share the reveal. Link sticker to WhatsApp MOON. **P10 Join the mission** | Name the brand. Open the list. |
+| Day 11 | **P06 Carousel "How a Moon Padel night works"** (8 slides) | Reply to the best Day 8 guesses about round 6 | Answer "what is it?" in 30 seconds. |
+| Day 12 | **R07 Reel "What is an Americano?"** (Higgsfield explainer, 15 s). Film the founder version later with cover L19. | **P11 "Which league are you?"** quiz | Educate beginners, the biggest audience. |
+| Day 13 | **P07 Carousel "From Earth to the Moon"** (10 medals, 4 slides) | Share the carousel to Stories | Show the long game: why come back. |
+| Day 14 | **P08 Find your league** | **P13 Founding 16** with the real confirmed count | Help people self-select D or C. Social proof, only with real numbers. |
+| Day 15 | **P12 First night poster** (all details confirmed) | Founding 16 update (real count only) | The ask. Date, time, venue, fee, 16 spots. |
+| Day 16 | **R08 Reel "Tonight."** ("Lights on." "Courts ready." "16 players." "Full moon." into a full moon rising beside Burj Khalifa over the Dubai skyline, 12 s) on the morning of launch day; **P09 "Tonight"** Story | Match-day Story set (section 6) | Launch. |
 
-**If first-night details are not confirmed by L-1:** post P12 with "Date announced to founding players first" and push WhatsApp MOON. Don't fake it.
+**If first-night details are not confirmed by Day 15:** post P12 with "Date announced to founding players first" and push WhatsApp MOON. Don't fake it.
 
 **Only use the Founding 16 and spots-left creatives with real numbers from the admin list.** If 5 of 16 are confirmed, say 5. A half-full first night is normal; inventing scarcity is not allowed.
 
@@ -157,17 +157,17 @@ The night itself is the best content we have. One person (not playing) runs Stor
 
 Every Reel: vertical 1080 x 1920, sound on, subtitles burned in, first frame works without sound, the logo appears only at the end or on the cover. Captions are short; Reel text carries the story.
 
-### Reel 0. "Something big is coming" (opening post, L-15, produced)
+### Reel 0. "Something big is coming" (opening post, Day 1, produced)
 - **File:** `creatives/motion/mp4/R00-something-big-is-coming.mp4` (8 s, 1080 x 1920). Cover: `creatives/png/R00-reel-cover-something-big.png`.
 - **Footage:** generated in Higgsfield (MAGI-2, 28 Nov 2026): a padel ball in total darkness, lit from behind so it starts as a thin crescent and turns into a full glowing "moon". No logo, no people, no venue.
-- **On-screen text:** kicker "DUBAI, AFTER DARK", then "SOMETHING BIG / IS COMING." rising in word by word ("BIG" in the logo's blue gradient), then a glowing orbit line and "15 NIGHTS TO MOONRISE".
+- **On-screen text:** kicker "DUBAI, AFTER DARK", then "SOMETHING BIG / IS COMING." rising in word by word ("BIG" in the logo's blue gradient), then a glowing orbit line and "COMING SOON".
 - **Moon elements:** faint twinkling stars, a glowing orbit line and a slow push in on the last frame. No logo and no brand name (Hola, 28 Nov): the teasers stay anonymous until the reveal.
 - **Sound:** original music made for this Reel (heartbeat build, impact as the headline lands, moonlit bells). Royalty free, since we made it. You can still swap in a trending sound in Instagram.
 - **Caption:** Something big is coming to Dubai. Turn on notifications.
 - **CTA:** Follow.
 
-### Hype Reels R01a to R01d (L-13 to L-7, produced)
-Four 8 s vertical Reels made from Higgsfield clips, the same treatment as R00: animated kicker and headline with one word in the logo blue, a "nights to moonrise" countdown, twinkling stars and a glowing orbit line, and original music for each. No logo, brand name, people or venue. Files are in `creatives/motion/mp4/`, covers in `creatives/png/`.
+### Hype Reels R01a to R01d (Day 3 to Day 9, produced)
+Four 8 s vertical Reels made from Higgsfield clips, the same treatment as R00: animated kicker and headline with one word in the logo blue, a "Coming soon" line (no countdown), twinkling stars and a glowing orbit line, and original music for each. No logo, brand name, people or venue. Files are in `creatives/motion/mp4/`, covers in `creatives/png/`.
 
 | File | Footage | Text | Caption |
 | --- | --- | --- | --- |
@@ -181,13 +181,13 @@ Same look as the hype Reels: animated captions, stars, original music, no logo. 
 
 | File | Day | Length | Captions | Caption for the post |
 | --- | --- | --- | --- | --- |
-| R06-brand-film-reveal | L-6 | 16 s | "16 players. 4 courts." / "6 rounds. New partners." / "Every point saved." / "Round 6 is secret." / "Then this." (gold medal) / "Every point counts." + WhatsApp MOON | Padel nights in Dubai where every point counts. Live scores, a podium every night, points that stay with you. WhatsApp "MOON" to join the first night. |
-| R07-what-is-americano | L-4 | 15 s | "No partner? No problem." / "New partner every round." / "Win. Move up a court." / "Every point is yours." / "Start in the D League." + WhatsApp MOON | Never played an Americano? It's the easiest way into competitive padel. Send this to the friend who keeps saying they're not ready. |
-| R08-moonrise-tonight | L | 12 s | "14 days." "7." "3." "1." then "Tonight." + "Come and watch. WhatsApp MOON" | Full moon. First night. See you on court. |
+| R06-brand-film-reveal | Day 10 | 16 s | "16 players. 4 courts." / "6 rounds. New partners." / "Every point saved." / "Round 6 is secret." / "Then this." (gold medal) / "Every point counts." + WhatsApp MOON | Padel nights in Dubai where every point counts. Live scores, a podium every night, points that stay with you. WhatsApp "MOON" to join the first night. |
+| R07-what-is-americano | Day 12 | 15 s | "No partner? No problem." / "New partner every round." / "Win. Move up a court." / "Every point is yours." / "Start in the D League." + WhatsApp MOON | Never played an Americano? It's the easiest way into competitive padel. Send this to the friend who keeps saying they're not ready. |
+| R08-moonrise-tonight | Day 16 | 12 s | "Lights on." "Courts ready." "16 players." "Full moon." then "Tonight." + "Come and watch. WhatsApp MOON" | Full moon. First night. See you on court. |
 
 The brand name is not shown in any Reel yet; P05 carries the reveal. Add the name to R06's end card only if the founders want the film to do the reveal too.
 
-### Reel 1. "Something is rising" (pre-launch teaser, L-14)
+### Reel 1. "Something is rising" (pre-launch teaser, Day 2)
 - **Concept:** A padel ball under a single floodlight, lit so only a crescent of it shows, slowly turning until it reads as our moon.
 - **Hook (0 to 1 s):** Total darkness, the sound of one ball bounce. On-screen: "Dubai."
 - **Shots:** 1) Black, bounce sound. 2) Macro: ball rolling into a sliver of light, crescent edge. 3) Slow rotation, more of the ball lit. 4) Cut to the crescent moon mark (P01 artwork) matching the same curve. 5) Hold on P01.
@@ -196,7 +196,7 @@ The brand name is not shown in any Reel yet; P05 carries the reveal. Add the nam
 - **Caption:** Something is rising over Dubai. Turn on notifications.
 - **CTA:** Follow.
 
-### Reel 2. Brand film "Every point counts" (reveal, L-6)
+### Reel 2. Brand film "Every point counts" (reveal, Day 10)
 - **Concept:** A night at Moon Padel in 25 seconds, from empty court to podium. If no event has happened yet, shoot a staged night with 16 friends; label nothing as a real event result.
 - **Hook:** Close-up of a hand tapping a name on the check-in tablet: "Checked in." On-screen: "Your padel night, but every point counts."
 - **Shots:** 1) Tablet tap. 2) Floodlights on, wide court. 3) Four fast rally clips, each ending on the point. 4) Big screen numbers ticking up. 5) Partners swapping, high fives. 6) Screen goes dark: "Scores locked". 7) Gold medal lifted. 8) Moon mark + "WhatsApp MOON".
@@ -205,7 +205,7 @@ The brand name is not shown in any Reel yet; P05 carries the reveal. Add the nam
 - **Caption:** Moon Padel is here. Americano nights in Dubai with live scores, a podium every night and points that stay with you forever. WhatsApp "MOON" to join the first night.
 - **CTA:** WhatsApp MOON. Collab with the venue and the players who appear.
 
-### Reel 3. "What is Americano?" (beginner explainer, L-4, then monthly)
+### Reel 3. "What is Americano?" (beginner explainer, Day 12, then monthly)
 - **Concept:** Talking head at the court, one founder, 30 seconds, explaining it to a friend who's never played one. Cover: L19.
 - **Hook:** "You don't need a partner to play a padel tournament. Here's how."
 - **Shots:** Founder to camera, cut-aways to the court diagram (How it works slide 5) and the 6-3 scoring slide.
@@ -215,7 +215,7 @@ The brand name is not shown in any Reel yet; P05 carries the reveal. Add the nam
 - **CTA:** Send to a friend. WhatsApp MOON.
 
 ### Reel 4. "Moonrise" (launch day morning)
-- **Concept:** The countdown stories as one sequence: crescent, quarter, gibbous, full, then the first night poster.
+- **Concept:** The moon phases as one sequence (crescent, quarter, gibbous, full), then the first night poster. No day numbers.
 - **Hook:** "14 days ago we posted this." (P01 on screen)
 - **Shots:** P01, P09 7, P09 3, P09 1, P09 Tonight, P12. Each morphs into the next.
 - **On-screen text:** "14 days." "7." "3." "1." "Tonight."
@@ -303,9 +303,9 @@ The brief's player journey starts with "Player sees our Instagram ad and message
 
 | Ad | Angle | Who it's for | Creative |
 | --- | --- | --- | --- |
-| A | **Your points. Saved forever.** | Regular social players | L15 |
-| B | **Never played a tournament?** | Beginners and lapsed players | L16 |
-| C | **Your name. Big screen.** | Competitive players, show-offs | L17 |
+| A | **Your points. Saved forever.** | Regular social players | Day 1 |
+| B | **Never played a tournament?** | Beginners and lapsed players | Day 0 |
+| C | **Your name. Big screen.** | Competitive players, show-offs | Day -1 |
 
 - **Objective:** Messages (WhatsApp click-to-chat), pre-filled "MOON". Optimise for conversations, not reach.
 - **Audience:** Dubai, 5 to 10 km around `[VENUE]`, interests padel and tennis, 21 to 45 to start. Retarget people who watched 50% of any Reel or engaged with the profile.
@@ -351,7 +351,7 @@ Review weekly: keep what fills spots, drop what only gets likes.
 **Facts needed on creatives:** `[DATE]`, `[DAY]`, `[START]`, `[END]`, `[TIME]`, `[VENUE]` (Dubai Padel Park per the brief, confirm), `[FEE]` in AED, `[WHATSAPP NUMBER]`, `[@HANDLE]`, `[X]` confirmed players or spots left, `[N]` night number, `[MONTH]`, player names, usernames, points and levels (real data, with permission), `[SIZE]` for team nights, `[BUDGET]` for ads, `[PERK]` for referrals.
 
 **Decisions:**
-1. Approve the theme and the "Moonrise" countdown.
+1. Approve the theme and the "Moonrise" moon-phase teasers (no countdown).
 2. Campaign line: "Every point counts." Yes or another?
 3. Launch date, so the L-minus calendar becomes real dates.
 4. Medal thresholds: the creatives use the Website Brief values (50, 100, 175, 250, 350, 450, 575, 700, 850, 1,000). The app still has placeholders for these, so confirm both match.
@@ -376,7 +376,7 @@ All PNGs are full size and ready to post once the placeholders are filled. Edit 
 | P06-how-01 to 08 | Carousel, 8 slides | How a Moon Padel night works |
 | P07-medals-01 to 04 | Carousel, 4 slides | From Earth to the Moon, the 10 medals |
 | P08-find-your-league | Feed | D and C levels |
-| P09-story-countdown-7, 3, 1, tonight | Story 9:16 | Moonrise countdown |
+| P09-story-countdown-tonight | Story 9:16 | Launch day Story. P09 7, 3 and 1 are retired (no countdown). |
 | P10-story-join-mission | Story | WhatsApp MOON call to action |
 | P11-story-league-quiz | Story | Quiz sticker Story |
 | P12-first-night-poster | Feed | First event |
@@ -409,13 +409,13 @@ All PNGs are full size and ready to post once the placeholders are filled. Edit 
 | File | Length | Use |
 | --- | --- | --- |
 | R00-something-big-is-coming | 8 s | **First post.** Higgsfield clip of the ball rising like a moon, with "Something big is coming." (Reel 0) |
-| R01a-lights-coming-on | 8 s | Higgsfield hype Reel, L-13 |
-| R01b-every-point-counts | 8 s | Higgsfield hype Reel, L-11 |
-| R01c-moon-rises-soon | 8 s | Higgsfield hype Reel, L-9 |
-| R01d-sixteen-players | 8 s | Higgsfield hype Reel, L-7 |
-| R06-brand-film-reveal | 16 s | Brand film for the reveal day, L-6 (Reel 2) |
-| R07-what-is-americano | 15 s | Beginner explainer, L-4 (Reel 3) |
-| R08-moonrise-tonight | 12 s | Launch morning countdown, L (Reel 4) |
+| R01a-lights-coming-on | 8 s | Higgsfield hype Reel, Day 3 |
+| R01b-every-point-counts | 8 s | Higgsfield hype Reel, Day 5 |
+| R01c-moon-rises-soon | 8 s | Higgsfield hype Reel, Day 7 |
+| R01d-sixteen-players | 8 s | Higgsfield hype Reel, Day 9 |
+| R06-brand-film-reveal | 16 s | Brand film for the reveal day, Day 10 (Reel 2) |
+| R07-what-is-americano | 15 s | Beginner explainer, Day 12 (Reel 3) |
+| R08-moonrise-tonight | 12 s | Launch morning, Day 16 (Reel 4) |
 | R01-something-rising | 9 s | Teaser 1 as a Reel: the crescent rises and lights up (Reel 1) |
 | R02-moonrise-countdown | 13 s | 7, 3, 1, Tonight while the moon fills to full (Reel 4) |
 | R03-points-gone | 9 s | Points counter climbs to 347, glitches back to 0000, "Gone." (Teaser 2) |
