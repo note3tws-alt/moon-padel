@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 SRC, OUT = os.path.join(ROOT, "src"), os.path.join(ROOT, "png")
 
-GRID = ["P04-teaser-secret-round", "P03-teaser-numbers", "P02-teaser-points",
+GRID = ["P04-teaser-secret-round", "P03-teaser-numbers", "P02-teaser-big-screen",
         "P06-how-01-cover", "P05-reveal", "P01-teaser-rising",
         "L01-event-poster-d", "P12-first-night-poster", "P07-medals-01-cover"]
 
