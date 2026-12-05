@@ -187,8 +187,8 @@ Same look as the hype Reels: animated captions, stars, original music, no logo. 
 
 The brand name is not shown in any Reel yet; P05 carries the reveal. Add the name to R06's end card only if the founders want the film to do the reveal too.
 
-### After-launch Reels R09 to R12 (produced, 5 Dec 2026)
-Made from the same Higgsfield clips, same look: animated captions, stars, original music, no logo, no countdown. Use them in the weekly rhythm (section 5) in the N-5 "Reel" slot until real event footage exists.
+### After-launch Reels R09 to R14 (produced, 5 Dec 2026)
+R09 to R12 are made from the same Higgsfield clips; R13 and R14 use two new Seedance clips (night rally, podium). Same look, same look: animated captions, stars, original music, no logo, no countdown. Use them in the weekly rhythm (section 5) in the N-5 "Reel" slot until real event footage exists.
 
 | File | Length | Captions | Caption for the post | Best slot |
 | --- | --- | --- | --- | --- |
@@ -196,6 +196,8 @@ Made from the same Higgsfield clips, same look: animated captions, stars, origin
 | R10-medal-journey | 12 s | "Every point adds up." / "Points become medals." (gold medal) / "Earth to the Moon." + WhatsApp MOON | Every point you win, in every event, counts towards your next medal. Even the ones from a loss. | Pair with the medal carousel or after a medal unlock |
 | R11-no-partner-needed | 12 s | "Come alone." / "Leave with new rivals." / "No partner. No problem." / "Start in the D League." + WhatsApp MOON | No partner? You don't need one. Come alone, play with everyone, leave with new rivals. | Beginner slot, once a fortnight |
 | R12-team-nights | 11 s | "Swap the team dinner." (Burj Khalifa moonrise) / "A night under the lights." / "Team nights." + WhatsApp TEAM | Swap the team dinner for a private padel night under the lights. WhatsApp "TEAM" to plan yours. | Monthly corporate post, pin in Q1 |
+| R13-moonlit-rally | 11.5 s | "Under the lights." (ball flies at camera under a full moon) / "Every rally counts." / "Play beyond." + WhatsApp MOON | Padel after dark in Dubai. Floodlights on, every rally counts. | Any week, good as the first post-launch Reel |
+| R14-the-podium | 11.5 s | "One podium." (podium with blank medals) / "Gold. Silver. Bronze." / "Your name here?" + WhatsApp MOON | Six rounds, one podium. Gold, silver and bronze go home at the end of every night. | Day before an event, or with the podium results post |
 
 ### Reel 1. "Something is rising" (pre-launch teaser, Day 2)
 - **Concept:** A padel ball under a single floodlight, lit so only a crescent of it shows, slowly turning until it reads as our moon.
