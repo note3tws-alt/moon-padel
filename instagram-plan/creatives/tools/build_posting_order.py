@@ -36,7 +36,7 @@ for i,(d,t,ti,fs,cap,note) in enumerate(P,1):
     n=f'{i:02d}'; day=16+(0 if d=='L' else int(d[1:])); names=[]
     for k,f in enumerate(fs,1):
         ext=os.path.splitext(f)[1]
-        if t=='Carousel': suf=f' - slide {k} of {len(fs)}'
+        if t=='Carousel': suf=f' - slide {chr(64+k)}'
         elif t=='Reel': suf=' - video' if ext=='.mp4' else ' - cover'
         else: suf=''
         nm=f'{n} Day {day} {t} - {ti}{suf}{ext}'; shutil.copy(f,f'{OUT}/{nm}'); names.append(nm)

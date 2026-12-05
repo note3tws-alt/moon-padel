@@ -35,7 +35,7 @@ def _():
   <div class="eyebrow">Dubai · after dark</div>
   <div class="h1" style="margin-top:28px">Something<br>is <span class="blue">rising</span></div>
   <div class="lead" style="margin-top:34px;max-width:760px">Over Dubai. On the court. Under the lights.</div>
-  <div class="row" style="margin-top:60px"><div class="line">Coming soon</div><div class="spacer"></div><div class="line" style="letter-spacing:.2em">01 / 04</div></div>
+  <div class="row" style="margin-top:60px"><div class="line">Coming soon</div><div class="spacer"></div><div class="line">Dubai</div></div>
 </div>"""
     return page("Teaser 1: Something is rising", body, "feed", "a")
 
@@ -48,7 +48,7 @@ def _():
       <span style="font-weight:800;font-size:44px;letter-spacing:.02em;text-transform:uppercase;color:{'#EAF6FF' if hot else '#3E4C66'}">{t}</span>
       <div class="spacer"></div><span class="num" style="font-size:44px;color:{'#EAF6FF' if hot else '#3E4C66'}">??</span></div>''' for n, t, hot in rows)
     body = f"""
-{topbar("02 / 04")}
+{topbar("Coming soon")}
 <div class="pad" style="padding-top:120px">
   <div class="card" style="padding:36px 30px 44px">
     <div class="row" style="padding:0 10px 10px"><div class="line" style="letter-spacing:.4em">Round 6 of 6</div><div class="spacer"></div>
@@ -69,7 +69,7 @@ def _():
       <div class="num {'gold-t' if n=='1' else 'blue'}" style="font-size:230px;line-height:.9">{n}</div>
       <div class="eyebrow" style="font-size:28px;color:#C9D6EA;text-shadow:none">{l}</div></div>''' for n, l in cells)
     body = f"""
-{topbar("03 / 04")}
+{topbar("Coming soon")}
 <div class="pad" style="padding-top:110px">
   <div class="h3">One night.<br><span class="blue">Do the maths.</span></div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:64px">{grid}</div>
@@ -89,7 +89,7 @@ def _():
     <div class="h2" style="margin-top:22px">Scores<br>locked</div>
     <div class="lead" style="margin-top:26px">Nobody sees the final standings.<br>Not until the reveal.</div>
   </div>
-  <div class="row" style="margin-top:50px"><div class="line">Coming soon</div><div class="spacer"></div><div class="line" style="letter-spacing:.2em">04 / 04</div></div>
+  <div class="row" style="margin-top:50px"><div class="line">Coming soon</div><div class="spacer"></div><div class="line">Dubai</div></div>
 </div>"""
     return page("Teaser 4: Round 6 is secret", body, "feed", "b")
 
@@ -113,7 +113,7 @@ def _():
 
 def how_slide(n, eyebrow, title, content, bg="a"):
     body = f"""
-{topbar(f"How it works · {n}/8")}
+{topbar("How it works")}
 <div class="pad" style="padding-top:120px">
   <div class="eyebrow">{eyebrow}</div>
   <div class="h3" style="margin-top:20px;font-size:76px">{title}</div>
@@ -144,7 +144,7 @@ def _():
       <div style="align-self:flex-start;max-width:720px;background:#16213F;border-radius:28px 28px 28px 6px;padding:26px 34px;font-size:32px;line-height:1.45;color:#DCE6F5">Welcome to Moon Padel. Here is your link to create your player profile. Pick your level and you're in.</div>
       <div style="align-self:flex-start;max-width:720px;background:#16213F;border-radius:28px 28px 28px 6px;padding:26px 34px;font-size:32px;line-height:1.45;color:#DCE6F5">Next event: {ph("DAY · TIME")} at {ph("VENUE")}. Confirm and pay by Ziina to lock your spot.</div>
     </div>"""
-    return how_slide(2, "Step 1 · Join", 'Send <span class="blue">“MOON”</span><br>on WhatsApp', chat)
+    return how_slide(2, "Join", 'Send <span class="blue">“MOON”</span><br>on WhatsApp', chat)
 
 
 @creative("P06-how-03-league")
@@ -154,7 +154,7 @@ def _():
     items = "".join(f'''<div class="card{' hot' if on else ''}" style="padding:22px 30px;display:flex;align-items:center;gap:30px;margin-bottom:18px">
         <span class="lvl{' c' if l.startswith('C') else ''}{' on' if on else ''}">{l}</span><span style="font-size:32px;color:#DCE6F5">{t}</span></div>''' for l, t, on in rows)
     content = items + '<div class="small" style="margin-top:14px">One event = one league. D and C players never play in the same event.</div>'
-    return how_slide(3, "Step 2 · Pick your league", 'Beginner or<br><span class="blue">intermediate?</span>', content, "b")
+    return how_slide(3, "Pick your league", 'Beginner or<br><span class="blue">intermediate?</span>', content, "b")
 
 
 @creative("P06-how-04-checkin")
@@ -169,7 +169,7 @@ def _():
       <div class="row" style="margin-top:30px;gap:24px"><div style="flex:1;height:14px;border-radius:9px;background:#16213F"><div style="width:72%;height:100%;border-radius:9px;background:linear-gradient(90deg,#1E9BFF,#6CCBFF);box-shadow:0 0 14px #1E9BFF"></div></div><div class="mont" style="font-weight:800;font-size:26px">12 / 16 IN</div></div>
     </div>
     <div class="lead" style="margin-top:40px">Your name is already waiting on the tablet. One tap and you're in.</div>'''
-    return how_slide(4, "Step 3 · Arrive", 'Find your name.<br><span class="blue">Tap. You\'re in.</span>', content)
+    return how_slide(4, "Arrive", 'Find your name.<br><span class="blue">Tap. You\'re in.</span>', content)
 
 
 @creative("P06-how-05-rounds")
@@ -185,7 +185,7 @@ def _():
         <div class="num blue" style="font-size:120px">15</div><div class="eyebrow" style="font-size:20px">min each</div></div>
     </div>
     <div class="lead" style="margin-top:44px"><b>New partner every round.</b> Winners move up a court, losers move down. You'll play with most of the room by the end of the night.</div>'''
-    return how_slide(5, "Step 4 · Play", 'Winners up.<br><span class="blue">Losers down.</span>', content, "b")
+    return how_slide(5, "Play", 'Winners up.<br><span class="blue">Losers down.</span>', content, "b")
 
 
 @creative("P06-how-06-points")
@@ -199,7 +199,7 @@ def _():
       <div class="row" style="justify-content:center;gap:30px;margin-top:20px"><span class="pill">You +6 pts</span><span class="pill" style="border-color:rgba(143,160,188,.6);box-shadow:none">Them +3 pts</span></div>
     </div>
     <div class="lead" style="margin-top:50px">No hidden formula. The points your pair wins go to <b>you</b>. Lose 6-3 and you still take 3 home. Every point counts.</div>'''
-    return how_slide(6, "Step 5 · Score", 'Every point<br><span class="blue">is yours</span>', content)
+    return how_slide(6, "Score", 'Every point<br><span class="blue">is yours</span>', content)
 
 
 @creative("P06-how-07-reveal")
@@ -210,15 +210,15 @@ def _():
       <div style="text-align:center">{podium_medal(3, 200)}<div class="mont" style="font-weight:800;font-size:30px;margin-top:10px">3RD</div></div>
     </div>
     <div class="lead" style="margin-top:60px">Round 6 is played in secret. The big screen hides the totals. Then bronze, silver and gold are revealed one at a time, with real medals.</div>'''
-    return how_slide(7, "Step 6 · The finale", 'Secret round.<br><span class="blue">Podium reveal.</span>', content, "b")
+    return how_slide(7, "The finale", 'Secret round.<br><span class="blue">Podium reveal.</span>', content, "b")
 
 
 @creative("P06-how-08-forever")
 def _():
     body = f"""
-{topbar("How it works · 8/8")}
+{topbar("How it works")}
 <div class="pad" style="padding-top:120px;align-items:center;text-align:center">
-  <div class="eyebrow">Step 7 · Come back</div>
+  <div class="eyebrow">Come back</div>
   <div class="h2" style="margin-top:24px;font-size:88px">Every point<br>is <span class="blue">saved forever</span></div>
   <div class="card hot" style="margin-top:56px;padding:44px 56px;width:100%">
     <div class="num" style="font-size:150px;color:#fff;text-shadow:0 0 40px rgba(63,184,255,.8)">233</div>
@@ -261,9 +261,9 @@ def medal_rows(items):
 @creative("P07-medals-02-first-five")
 def _():
     body = f"""
-{topbar("Medal journey · 2/4")}
+{topbar("Medal journey")}
 <div class="pad" style="padding-top:110px">
-  <div class="eyebrow">Medals 1 to 5</div>
+  <div class="eyebrow">The first five</div>
   <div class="h3" style="margin-top:16px">The first ones<br><span class="blue">come fast</span></div>
   <div style="margin-top:40px">{medal_rows(JOURNEY[:5])}</div>
 </div>"""
@@ -273,9 +273,9 @@ def _():
 @creative("P07-medals-03-last-five")
 def _():
     body = f"""
-{topbar("Medal journey · 3/4")}
+{topbar("Medal journey")}
 <div class="pad" style="padding-top:110px">
-  <div class="eyebrow">Medals 6 to 10</div>
+  <div class="eyebrow">The last five</div>
   <div class="h3" style="margin-top:16px">The last ones<br><span class="gold-t">take dedication</span></div>
   <div style="margin-top:40px">{medal_rows(JOURNEY[5:])}</div>
 </div>"""
@@ -285,10 +285,10 @@ def _():
 @creative("P07-medals-04-start")
 def _():
     body = f"""
-{topbar("Medal journey · 4/4")}
+{topbar("Medal journey")}
 <div class="pad" style="padding-top:140px;align-items:center;text-align:center">
   {journey_medal("First Light", 300)}
-  <div class="eyebrow" style="margin-top:30px">Medal 1 of 10</div>
+  <div class="eyebrow" style="margin-top:30px">Your first medal</div>
   <div class="h2" style="margin-top:20px;font-size:90px">First Light<br><span class="blue">50 points</span></div>
   <div class="lead" style="margin-top:34px">Every point you win, in every event, counts towards it. Even the ones from a loss.</div>
   <div style="margin-top:50px"><span class="btn">{wa_icon(46)} Start: WhatsApp “MOON”</span></div>
@@ -400,7 +400,7 @@ def _():
     body = f"""
 {moon(860, "full", "position:absolute;left:110px;top:-300px")}
 <div class="pad" style="padding-top:470px">
-  <div class="eyebrow">Moon Padel · Night 01</div>
+  <div class="eyebrow">Moon Padel · Dubai</div>
   <div class="h1" style="margin-top:16px;font-size:150px">First<br><span class="blue">night</span></div>
   <div class="card" style="margin-top:40px;padding:14px 44px 20px">{info}</div>
   <div class="row" style="margin-top:44px;gap:30px"><span class="btn">{wa_icon(46)} WhatsApp “MOON”</span><span class="lead" style="font-size:30px">16 players.<br>4 courts.</span></div>
@@ -414,7 +414,7 @@ def _():
     body = f"""
 {topbar("Founding players")}
 <div class="pad" style="align-items:center;text-align:center">
-  <div class="eyebrow">Night 01</div>
+  <div class="eyebrow">Founding players</div>
   <div class="h1" style="font-size:120px;margin-top:20px">The founding<br><span class="blue">16</span></div>
   <div class="lead" style="margin-top:28px">The first names on the Moon Padel leaderboard. Forever.</div>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px;width:100%">{slots}</div>
@@ -541,7 +541,7 @@ def _():
 def _():
     body = f"""
 <div class="pad" style="align-items:center;text-align:center;justify-content:center">
-  <div class="eyebrow">Medal 4 of 10 unlocked</div>
+  <div class="eyebrow">New medal unlocked</div>
   <div style="margin-top:50px">{journey_medal("Stardust", 420)}</div>
   <div class="mont" style="font-weight:800;font-size:56px;margin-top:40px">{ph("@USERNAME")}</div>
   <div class="h1" style="font-size:150px;margin-top:10px"><span class="blue">Stardust</span></div>
@@ -727,7 +727,7 @@ def _():
 
 @creative("L20-reel-cover-first-night")
 def _():
-    return reel_cover("Reel cover: first night", "Night 01", 'First <span class="blue">night</span>', "gibbous", "a")
+    return reel_cover("Reel cover: first night", "Dubai", 'First <span class="blue">night</span>', "gibbous", "a")
 
 
 if __name__ == "__main__":
