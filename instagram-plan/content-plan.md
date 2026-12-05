@@ -187,6 +187,16 @@ Same look as the hype Reels: animated captions, stars, original music, no logo. 
 
 The brand name is not shown in any Reel yet; P05 carries the reveal. Add the name to R06's end card only if the founders want the film to do the reveal too.
 
+### After-launch Reels R09 to R12 (produced, 5 Dec 2026)
+Made from the same Higgsfield clips, same look: animated captions, stars, original music, no logo, no countdown. Use them in the weekly rhythm (section 5) in the N-5 "Reel" slot until real event footage exists.
+
+| File | Length | Captions | Caption for the post | Best slot |
+| --- | --- | --- | --- | --- |
+| R09-winners-up | 12.5 s | "Winners move up." / "Losers move down." / "New partner. Every round." / "Climb the ladder." + WhatsApp MOON | Win your court, move up. Lose it, move down. New partner every round. That's a Ladder Americano. | Week 1 after launch, then before every event |
+| R10-medal-journey | 12 s | "Every point adds up." / "Points become medals." (gold medal) / "Earth to the Moon." + WhatsApp MOON | Every point you win, in every event, counts towards your next medal. Even the ones from a loss. | Pair with the medal carousel or after a medal unlock |
+| R11-no-partner-needed | 12 s | "Come alone." / "Leave with new rivals." / "No partner. No problem." / "Start in the D League." + WhatsApp MOON | No partner? You don't need one. Come alone, play with everyone, leave with new rivals. | Beginner slot, once a fortnight |
+| R12-team-nights | 11 s | "Swap the team dinner." (Burj Khalifa moonrise) / "A night under the lights." / "Team nights." + WhatsApp TEAM | Swap the team dinner for a private padel night under the lights. WhatsApp "TEAM" to plan yours. | Monthly corporate post, pin in Q1 |
+
 ### Reel 1. "Something is rising" (pre-launch teaser, Day 2)
 - **Concept:** A padel ball under a single floodlight, lit so only a crescent of it shows, slowly turning until it reads as our moon.
 - **Hook (0 to 1 s):** Total darkness, the sound of one ball bounce. On-screen: "Dubai."
