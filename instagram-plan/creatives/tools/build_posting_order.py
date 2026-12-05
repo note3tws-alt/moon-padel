@@ -7,7 +7,7 @@ P=[ # (day, type, title, [files], caption, story note)
 ('L-15','Reel','Something big is coming',[mp('R00-something-big-is-coming'),png('R00-reel-cover-something-big')],'Something big is coming to Dubai. Turn on notifications.','Share the Reel to Stories with a question sticker: "What do you think it is?"'),
 ('L-14','Post','Something is rising',[png('P01-teaser-rising')],'Something is rising over Dubai. Turn on notifications.','Repost to Stories with a question sticker: "What do you think is coming?"'),
 ('L-13','Reel','The lights are coming on',[mp('R01a-lights-coming-on'),png('R01a-reel-cover-lights')],'The lights are coming on in Dubai. Soon.','Share to Stories with an emoji slider.'),
-('L-12','Post','Every point gone',[png('P02-teaser-points')],'How many padel points did you win this year? Nobody kept count. Not for much longer.','Poll: "Do you know how many points you won this year?" Yes / No idea'),
+('L-12','Post','Your name on the big screen',[png('P02-teaser-big-screen')],'Picture your name at the top of the board. Live scores, every round, on the big screen. Coming soon to Dubai.','Poll: "Ever seen your padel score on a big screen?" Yes / Not yet'),
 ('L-11','Reel','Every point will count',[mp('R01b-every-point-counts'),png('R01b-reel-cover-point')],'Every rally. Every point. This time it counts.','Share to Stories with a question box: "Guess what we\'re counting"'),
 ('L-10','Post','16 4 6 1',[png('P03-teaser-numbers')],'16. 4. 6. 1. Guesses in the comments.','Slider sticker: "How competitive are you?"'),
 ('L-9','Reel','The moon rises soon',[mp('R01c-moon-rises-soon'),png('R01c-reel-cover-moon')],'Watch the sky.','Share to Stories with a notify sticker.'),

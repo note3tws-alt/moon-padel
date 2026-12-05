@@ -11,7 +11,7 @@ For a Reel, upload the MP4 and choose the PNG with the same number as the cover.
 | 01 | Day 1 | Reel | 2 files | Something big is coming to Dubai. Turn on notifications. | Share the Reel to Stories with a question sticker: "What do you think it is?" |
 | 02 | Day 2 | Post | 1 file | Something is rising over Dubai. Turn on notifications. | Repost to Stories with a question sticker: "What do you think is coming?" |
 | 03 | Day 3 | Reel | 2 files | The lights are coming on in Dubai. Soon. | Share to Stories with an emoji slider. |
-| 04 | Day 4 | Post | 1 file | How many padel points did you win this year? Nobody kept count. Not for much longer. | Poll: "Do you know how many points you won this year?" Yes / No idea |
+| 04 | Day 4 | Post | 1 file | Picture your name at the top of the board. Live scores, every round, on the big screen. Coming soon to Dubai. | Poll: "Ever seen your padel score on a big screen?" Yes / Not yet |
 | 05 | Day 5 | Reel | 2 files | Every rally. Every point. This time it counts. | Share to Stories with a question box: "Guess what we're counting" |
 | 06 | Day 6 | Post | 1 file | 16. 4. 6. 1. Guesses in the comments. | Slider sticker: "How competitive are you?" |
 | 07 | Day 7 | Reel | 2 files | Watch the sky. | Share to Stories with a notify sticker. |

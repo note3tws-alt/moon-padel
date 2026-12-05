@@ -76,7 +76,7 @@ Days count up from the first post (Day 1). Day 16 is launch day and is posted on
 | Day 1 | **R00 Reel "Something big is coming"** (opening post, Higgsfield clip). The first thing on the grid. | Share the Reel to Stories with a "?" question sticker: "What do you think it is?" | Open the account with motion, not a poster. |
 | Day 2 | **P01 Teaser "Something is rising"** (crescent). Or as a Reel: Reel 1. | Repost with a "?" question sticker: "What do you think is coming?" | Stop the scroll. Start the mystery. |
 | Day 3 | **R01a Reel "The lights are coming on."** (Higgsfield: floodlights switch on over an empty court) | Share to Stories with an emoji slider on the lights | Keep the momentum from R00. |
-| Day 4 | **P02 Teaser "Every rally. Every point. Gone."** | Poll: "Do you know how many points you won this year?" Yes / No idea | Plant the pain: nobody records social padel. |
+| Day 4 | **P02 Teaser "Your name. On the big screen."** (live leaderboard, round 6 of 6) | Poll: "Ever seen your padel score on a big screen?" Yes / Not yet | Make people picture themselves on the leaderboard. |
 | Day 5 | **R01b Reel "Every point will count."** (Higgsfield: slow-motion ball into the glass, blue ripple) | Share to Stories: "Guess what we're counting" question box | Tease the core idea: points that are saved. |
 | Day 6 | **P03 Teaser "16 · 4 · 6 · 1"** | Slider sticker on "How competitive are you?" | Hint at the format without explaining it. |
 | Day 7 | **R01c Reel "The moon rises soon."** (Higgsfield: full moon rising over a rooftop court) | Share to Stories with a notify sticker | Tie the name to the moon without saying it. |
@@ -279,7 +279,7 @@ Short, natural, few emojis, one or two hashtags at most (`#padeldubai` and, afte
 
 - **R00 Something big is coming (first post):** Something big is coming to Dubai. Turn on notifications.
 - **P01 Something is rising:** Something is rising over Dubai. Turn on notifications.
-- **P02 Points gone:** How many padel points did you win this year? Nobody kept count. Not for much longer.
+- **P02 Big screen:** Picture your name at the top of the board. Live scores, every round, on the big screen. Coming soon to Dubai.
 - **P03 The numbers:** 16. 4. 6. 1. Guesses in the comments.
 - **P04 Scores locked:** Round 6 is played in secret. You'll see why.
 - **P05 Reveal:** Moon Padel is here. Americano nights in Dubai with live scores on the big screen, a podium every night and points that stay with you forever. WhatsApp "MOON" to join the first night. #padeldubai
@@ -369,7 +369,7 @@ All PNGs are full size and ready to post once the placeholders are filled. Edit 
 | File | Format | Use |
 | --- | --- | --- |
 | P01-teaser-rising | Feed 3:4 | Teaser 1, crescent |
-| P02-teaser-points | Feed | Teaser 2, points gone |
+| P02-teaser-big-screen | Feed | Teaser 2, your name on the big screen (replaced "points gone", 5 Dec 2026) |
 | P03-teaser-numbers | Feed | Teaser 3, 16 · 4 · 6 · 1 |
 | P04-teaser-secret-round | Feed | Teaser 4, scores locked |
 | P05-reveal | Feed | Brand reveal |

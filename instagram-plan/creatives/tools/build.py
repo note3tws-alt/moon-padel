@@ -40,20 +40,26 @@ def _():
     return page("Teaser 1: Something is rising", body, "feed", "a")
 
 
-@creative("P02-teaser-points")
+@creative("P02-teaser-big-screen")
 def _():
-    digits = "".join(f'<div class="card" style="width:190px;height:270px;display:flex;align-items:center;justify-content:center"><span class="num" style="font-size:190px;color:#EAF6FF;text-shadow:0 0 40px rgba(63,184,255,.8)">0</span></div>' for _ in range(4))
+    rows = [("01", "Your name", True), ("02", "? ? ? ? ? ?", False), ("03", "? ? ? ? ?", False), ("04", "? ? ? ? ? ? ?", False)]
+    lines = "".join(f'''<div class="row" style="padding:26px 34px;border-radius:18px;{'background:rgba(30,155,255,.16);box-shadow:inset 0 0 0 2px rgba(63,184,255,.7)' if hot else 'background:rgba(255,255,255,.03)'};margin-top:14px">
+      <span class="num" style="font-size:44px;color:{'#3FB8FF' if hot else '#5D6E8C'};width:110px">{n}</span>
+      <span style="font-weight:800;font-size:44px;letter-spacing:.02em;text-transform:uppercase;color:{'#EAF6FF' if hot else '#3E4C66'}">{t}</span>
+      <div class="spacer"></div><span class="num" style="font-size:44px;color:{'#EAF6FF' if hot else '#3E4C66'}">??</span></div>''' for n, t, hot in rows)
     body = f"""
 {topbar("02 / 04")}
-<div class="pad" style="justify-content:center;align-items:center;text-align:center">
-  <div class="eyebrow">Your padel points this year</div>
-  <div class="row" style="gap:26px;margin:56px 0 30px">{digits}</div>
-  <div class="line" style="letter-spacing:.5em">Saved: none</div>
-  <div class="h2" style="margin-top:110px">Every rally.<br>Every point.<br><span class="blue">Gone.</span></div>
-  <div class="lead" style="margin-top:44px">Not for much longer.</div>
+<div class="pad" style="padding-top:120px">
+  <div class="card" style="padding:36px 30px 44px">
+    <div class="row" style="padding:0 10px 10px"><div class="line" style="letter-spacing:.4em">Round 6 of 6</div><div class="spacer"></div>
+      <div class="line" style="letter-spacing:.3em;color:#3FB8FF"><span style="display:inline-block;width:16px;height:16px;border-radius:50%;background:#3FB8FF;box-shadow:0 0 18px #3FB8FF;margin-right:14px;vertical-align:middle"></span>Live</div></div>
+    {lines}
+  </div>
+  <div class="h2" style="margin-top:80px">Your name.<br>On the <span class="blue">big screen.</span></div>
+  <div class="lead" style="margin-top:36px">Live scores. Every rally. Every round.</div>
 </div>
-{foot("Moon Padel · Dubai", "Coming soon")}"""
-    return page("Teaser 2: Points gone", body, "feed", "b")
+{foot("Dubai · Under the lights", "Coming soon")}"""
+    return page("Teaser 2: Your name on the big screen", body, "feed", "b")
 
 
 @creative("P03-teaser-numbers")
